@@ -1,16 +1,22 @@
 {
-  "generatedAt": "2026-12-04T19:09:49.875Z",
+  "generatedAt": "2026-12-05T01:51:34.214Z",
   "routes": [
     {
       "id": "sha-cts",
-      "lastChecked": "2026-12-04T19:09:37.299Z",
-      "lowest": null,
+      "lastChecked": "2026-12-05T01:51:22.624Z",
+      "lowest": {
+        "departDate": "2027-03-06",
+        "returnDate": "2027-03-19",
+        "stayDays": 13,
+        "outbound": 1202,
+        "inbound": 2973,
+        "total": 4175,
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0QVPO7",
+        "outboundFlight": "9C8791",
+        "inboundFlight": "MU280"
+      },
       "alternatives": [],
       "history": [
-        {
-          "checkedAt": "2026-11-18T04:26:47.510Z",
-          "total": 3312
-        },
         {
           "checkedAt": "2026-11-18T14:05:15.692Z",
           "total": 3311
@@ -102,32 +108,32 @@
         {
           "checkedAt": "2026-12-03T18:50:31.503Z",
           "total": 4033
+        },
+        {
+          "checkedAt": "2026-12-05T01:51:22.623Z",
+          "total": 4175
         }
       ],
       "lastAlertedTotal": 1098,
       "alert": null,
-      "error": "尚未发现符合停留条件的直飞往返组合"
+      "error": null
     },
     {
       "id": "hgh-aat",
-      "lastChecked": "2026-12-04T19:09:40.448Z",
+      "lastChecked": "2026-12-05T01:51:25.823Z",
       "lowest": {
-        "departDate": "2027-03-03",
-        "returnDate": "2027-03-10",
-        "stayDays": 7,
-        "outbound": 800,
-        "inbound": 1000,
-        "total": 1800,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2vJ59B",
+        "departDate": "2026-12-06",
+        "returnDate": "2026-12-09",
+        "stayDays": 3,
+        "outbound": 690,
+        "inbound": 690,
+        "total": 1380,
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2YSqXI",
         "outboundFlight": "GJ8081",
         "inboundFlight": "GJ8082"
       },
       "alternatives": [],
       "history": [
-        {
-          "checkedAt": "2026-11-23T02:50:06.257Z",
-          "total": 2679
-        },
         {
           "checkedAt": "2026-11-24T00:56:23.956Z",
           "total": 1800
@@ -219,6 +225,10 @@
         {
           "checkedAt": "2026-12-04T19:09:40.448Z",
           "total": 1800
+        },
+        {
+          "checkedAt": "2026-12-05T01:51:25.823Z",
+          "total": 1380
         }
       ],
       "lastAlertedTotal": 1380,
@@ -227,47 +237,32 @@
     },
     {
       "id": "hgh-kmg",
-      "lastChecked": "2026-12-04T19:09:49.875Z",
+      "lastChecked": "2026-12-05T01:51:34.214Z",
       "lowest": {
-        "departDate": "2026-12-05",
-        "returnDate": "2026-12-08",
-        "stayDays": 3,
+        "departDate": "2026-12-08",
+        "returnDate": "2026-12-10",
+        "stayDays": 2,
         "outbound": 300,
         "inbound": 300,
         "total": 600,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3SI27u",
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0zRxg1",
         "outboundFlight": "JD5517",
         "inboundFlight": "JD5518"
       },
       "alternatives": [
         {
-          "departDate": "2026-12-05",
-          "returnDate": "2026-12-09",
-          "stayDays": 4,
+          "departDate": "2026-12-08",
+          "returnDate": "2026-12-13",
+          "stayDays": 5,
           "outbound": 300,
-          "inbound": 350,
-          "total": 650,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3SI27u",
+          "inbound": 349,
+          "total": 649,
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0zRxg1",
           "outboundFlight": "JD5517",
-          "inboundFlight": "8L9559"
-        },
-        {
-          "departDate": "2026-12-05",
-          "returnDate": "2026-12-07",
-          "stayDays": 2,
-          "outbound": 300,
-          "inbound": 350,
-          "total": 650,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3SI27u",
-          "outboundFlight": "JD5517",
-          "inboundFlight": "MF8452"
+          "inboundFlight": "8L9935"
         }
       ],
       "history": [
-        {
-          "checkedAt": "2026-11-24T10:59:29.694Z",
-          "total": 600
-        },
         {
           "checkedAt": "2026-11-24T21:16:44.752Z",
           "total": 610
@@ -358,6 +353,10 @@
         },
         {
           "checkedAt": "2026-12-04T19:09:49.875Z",
+          "total": 600
+        },
+        {
+          "checkedAt": "2026-12-05T01:51:34.214Z",
           "total": 600
         }
       ],
