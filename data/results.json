@@ -1,26 +1,22 @@
 {
-  "generatedAt": "2026-12-19T21:24:29.935Z",
+  "generatedAt": "2026-12-20T01:01:59.500Z",
   "routes": [
     {
       "id": "sha-cts",
-      "lastChecked": "2026-12-19T21:24:16.798Z",
+      "lastChecked": "2026-12-20T01:01:44.598Z",
       "lowest": {
-        "departDate": "2027-01-02",
-        "returnDate": "2027-01-14",
-        "stayDays": 12,
-        "outbound": 15207,
-        "inbound": 2416,
-        "total": 17623,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2AJfSy",
-        "outboundFlight": "JL5632",
+        "departDate": "2027-03-16",
+        "returnDate": "2027-03-23",
+        "stayDays": 7,
+        "outbound": 1885,
+        "inbound": 1436,
+        "total": 3321,
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F15feKp",
+        "outboundFlight": "MU279",
         "inboundFlight": "9C8792"
       },
       "alternatives": [],
       "history": [
-        {
-          "checkedAt": "2026-12-07T01:53:54.687Z",
-          "total": 2645
-        },
         {
           "checkedAt": "2026-12-07T11:39:40.622Z",
           "total": 3333
@@ -112,6 +108,10 @@
         {
           "checkedAt": "2026-12-19T21:24:16.798Z",
           "total": 17623
+        },
+        {
+          "checkedAt": "2026-12-20T01:01:44.598Z",
+          "total": 3321
         }
       ],
       "lastAlertedTotal": 1098,
@@ -120,24 +120,20 @@
     },
     {
       "id": "hgh-aat",
-      "lastChecked": "2026-12-19T21:24:20.931Z",
+      "lastChecked": "2026-12-20T01:01:50.005Z",
       "lowest": {
         "departDate": "2027-01-05",
-        "returnDate": "2027-01-08",
-        "stayDays": 3,
+        "returnDate": "2027-01-09",
+        "stayDays": 4,
         "outbound": 1000,
         "inbound": 1150,
         "total": 2150,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F4RYHRw",
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F33adh5",
         "outboundFlight": "GJ6099",
         "inboundFlight": "GJ6100"
       },
       "alternatives": [],
       "history": [
-        {
-          "checkedAt": "2026-12-10T04:13:22.436Z",
-          "total": 1800
-        },
         {
           "checkedAt": "2026-12-11T10:18:48.169Z",
           "total": 2760
@@ -229,6 +225,10 @@
         {
           "checkedAt": "2026-12-19T21:24:20.931Z",
           "total": 2150
+        },
+        {
+          "checkedAt": "2026-12-20T01:01:50.005Z",
+          "total": 2150
         }
       ],
       "lastAlertedTotal": 1380,
@@ -237,7 +237,7 @@
     },
     {
       "id": "hgh-kmg",
-      "lastChecked": "2026-12-19T21:24:29.935Z",
+      "lastChecked": "2026-12-20T01:01:59.500Z",
       "lowest": {
         "departDate": "2026-12-28",
         "returnDate": "2026-12-30",
@@ -245,7 +245,7 @@
         "outbound": 400,
         "inbound": 299,
         "total": 699,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F14T7k7",
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1dX7y3",
         "outboundFlight": "JD5157",
         "inboundFlight": "8L9935"
       },
@@ -257,7 +257,7 @@
           "outbound": 400,
           "inbound": 300,
           "total": 700,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F14T7k7",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1dX7y3",
           "outboundFlight": "JD5157",
           "inboundFlight": "JD5158"
         },
@@ -268,7 +268,7 @@
           "outbound": 400,
           "inbound": 300,
           "total": 700,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2Loe5E",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3YAJyE",
           "outboundFlight": "JD5517",
           "inboundFlight": "JD5128"
         },
@@ -279,7 +279,7 @@
           "outbound": 400,
           "inbound": 300,
           "total": 700,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2Loe5E",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3YAJyE",
           "outboundFlight": "JD5517",
           "inboundFlight": "JD5158"
         },
@@ -290,27 +290,23 @@
           "outbound": 400,
           "inbound": 300,
           "total": 700,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2Loe5E",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3YAJyE",
           "outboundFlight": "JD5517",
           "inboundFlight": "JD5518"
         },
         {
-          "departDate": "2026-12-24",
-          "returnDate": "2026-12-26",
+          "departDate": "2027-01-06",
+          "returnDate": "2027-01-08",
           "stayDays": 2,
-          "outbound": 410,
-          "inbound": 299,
-          "total": 709,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0XqsAX",
-          "outboundFlight": "JD5127",
-          "inboundFlight": "8L9559"
+          "outbound": 400,
+          "inbound": 300,
+          "total": 700,
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F204Uxy",
+          "outboundFlight": "8L9560",
+          "inboundFlight": "JD5128"
         }
       ],
       "history": [
-        {
-          "checkedAt": "2026-12-10T19:48:01.843Z",
-          "total": 599
-        },
         {
           "checkedAt": "2026-12-11T10:18:57.661Z",
           "total": 500
@@ -401,6 +397,10 @@
         },
         {
           "checkedAt": "2026-12-19T21:24:29.935Z",
+          "total": 699
+        },
+        {
+          "checkedAt": "2026-12-20T01:01:59.500Z",
           "total": 699
         }
       ],
