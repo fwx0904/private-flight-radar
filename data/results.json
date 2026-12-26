@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T18:10:53.109Z",
+  "generatedAt": "2026-12-26T21:55:56.211Z",
   "routes": [
     {
       "id": "sha-cts",
-      "lastChecked": "2026-12-26T18:10:39.461Z",
+      "lastChecked": "2026-12-26T21:55:43.583Z",
       "lowest": {
         "departDate": "2027-01-01",
         "returnDate": "2027-01-12",
@@ -11,16 +11,12 @@
         "outbound": 15207,
         "inbound": 2135,
         "total": 17342,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3NCXCY",
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F4TKSAP",
         "outboundFlight": "JL5632",
         "inboundFlight": "9C8792"
       },
       "alternatives": [],
       "history": [
-        {
-          "checkedAt": "2026-12-20T18:29:14.126Z",
-          "total": 17543
-        },
         {
           "checkedAt": "2026-12-20T22:28:08.940Z",
           "total": 17842
@@ -112,6 +108,10 @@
         {
           "checkedAt": "2026-12-26T18:10:39.461Z",
           "total": 17342
+        },
+        {
+          "checkedAt": "2026-12-26T21:55:43.583Z",
+          "total": 17342
         }
       ],
       "lastAlertedTotal": 1098,
@@ -120,7 +120,7 @@
     },
     {
       "id": "hgh-aat",
-      "lastChecked": "2026-12-26T18:10:43.706Z",
+      "lastChecked": "2026-12-26T21:55:47.552Z",
       "lowest": {
         "departDate": "2027-01-03",
         "returnDate": "2027-01-09",
@@ -128,28 +128,24 @@
         "outbound": 919,
         "inbound": 998,
         "total": 1917,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2DUyru",
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0tA2Fd",
         "outboundFlight": "GJ8081",
         "inboundFlight": "GJ6100"
       },
       "alternatives": [
         {
           "departDate": "2027-01-03",
-          "returnDate": "2027-01-08",
-          "stayDays": 5,
+          "returnDate": "2027-01-10",
+          "stayDays": 7,
           "outbound": 919,
           "inbound": 1124,
           "total": 2043,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2DUyru",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0tA2Fd",
           "outboundFlight": "GJ8081",
           "inboundFlight": "GJ8082"
         }
       ],
       "history": [
-        {
-          "checkedAt": "2026-12-20T18:29:20.324Z",
-          "total": 2200
-        },
         {
           "checkedAt": "2026-12-20T22:28:15.028Z",
           "total": 2300
@@ -241,6 +237,10 @@
         {
           "checkedAt": "2026-12-26T18:10:43.706Z",
           "total": 1917
+        },
+        {
+          "checkedAt": "2026-12-26T21:55:47.552Z",
+          "total": 1917
         }
       ],
       "lastAlertedTotal": 1380,
@@ -249,7 +249,7 @@
     },
     {
       "id": "hgh-kmg",
-      "lastChecked": "2026-12-26T18:10:53.109Z",
+      "lastChecked": "2026-12-26T21:55:56.211Z",
       "lowest": {
         "departDate": "2027-01-04",
         "returnDate": "2027-01-08",
@@ -257,7 +257,7 @@
         "outbound": 397,
         "inbound": 200,
         "total": 597,
-        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2z0Tdx",
+        "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0tU09q",
         "outboundFlight": "8L9560",
         "inboundFlight": "JD5158"
       },
@@ -269,7 +269,7 @@
           "outbound": 397,
           "inbound": 200,
           "total": 597,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2z0Tdx",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0tU09q",
           "outboundFlight": "8L9560",
           "inboundFlight": "JD5518"
         },
@@ -280,7 +280,7 @@
           "outbound": 400,
           "inbound": 199,
           "total": 599,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1alG7z",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1YRJBL",
           "outboundFlight": "JD5127",
           "inboundFlight": "8L9935"
         },
@@ -291,7 +291,7 @@
           "outbound": 400,
           "inbound": 200,
           "total": 600,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1alG7z",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1YRJBL",
           "outboundFlight": "JD5127",
           "inboundFlight": "JD5518"
         },
@@ -302,7 +302,7 @@
           "outbound": 400,
           "inbound": 200,
           "total": 600,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2hYcT9",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2ZogO0",
           "outboundFlight": "JD5157",
           "inboundFlight": "JD5158"
         },
@@ -313,16 +313,12 @@
           "outbound": 400,
           "inbound": 200,
           "total": 600,
-          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2hYcT9",
+          "link": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2ZogO0",
           "outboundFlight": "JD5157",
           "inboundFlight": "JD5518"
         }
       ],
       "history": [
-        {
-          "checkedAt": "2026-12-20T18:29:28.163Z",
-          "total": 550
-        },
         {
           "checkedAt": "2026-12-20T22:28:22.459Z",
           "total": 550
@@ -413,6 +409,10 @@
         },
         {
           "checkedAt": "2026-12-26T18:10:53.109Z",
+          "total": 597
+        },
+        {
+          "checkedAt": "2026-12-26T21:55:56.211Z",
           "total": 597
         }
       ],
